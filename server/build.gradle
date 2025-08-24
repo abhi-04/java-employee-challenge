@@ -10,3 +10,9 @@ dependencies {
 springBoot {
     mainClass = 'com.reliaquest.server.ServerApplication'
 }
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
